@@ -13,7 +13,7 @@ h1 {
     font-size: 36pt;
 }
 main, header, footer, nav ul {
-    max-width: 640rem;
+    
     margin: 0 auto 0 auto;
 }
 main {
@@ -30,13 +30,19 @@ main {
 header {
     background-image: url("../img/header_blur.jpg");
     background-size: cover;
+    background-position: center;
     overflow: hidden;
+    margin: 0 20px;
     width: 100%;
     height: 200px;
+    display: flex;
+    align-items: center;
     opacity: 0.9;
 }
 
 header h1 {
+    color: white;
+    padding: 20px;
     width:40rem;
     margin: 0 auto;
     text-align: center;
@@ -74,6 +80,15 @@ nav li {
     font-weight: bold;
 }
 
+.wrapper {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+
+.wrapper div {
+    text-align: center;
+}
+
 .allergen {
     color: #ff5500;
     font-weight: bold;
@@ -83,8 +98,10 @@ nav li {
 }
 
 #choose-burger {
-    background-color: black;
+    background-color: rgb(39, 36, 36);
     color: white;
+    border: 2px dotted white;
+    padding: 20px;
     
 }
 
@@ -99,6 +116,12 @@ nav li {
     padding: 10px;
     margin: 10px;
     
+}
+
+#customerinfo {
+    background-color: rgb(189, 160, 160);
+    border: 2px inset rgb(249, 2, 2);
+    padding: 20px;
 }
 
 button:hover {
