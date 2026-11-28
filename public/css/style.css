@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Agbalumo&family=Cormorant:wght@700&display=swap');
 body {
-    font-size: 12pt;
+    font-size: 14pt;
+     font-family: 'Courier New', Courier, monospace; 
 }
 
 p {
@@ -12,11 +13,11 @@ h1 {
     font-size: 36pt;
 }
 main, header, footer, nav ul {
-    max-width: 40rem;
+    max-width: 640rem;
     margin: 0 auto 0 auto;
 }
 main {
-    background-color: bisque;
+    background-color: #e4e2de;
 }
 
 /* nav ul li {
@@ -27,12 +28,12 @@ main {
 } */
 
 header {
-    background-image: url("../img/polacks.jpg");
+    background-image: url("../img/header_blur.jpg");
     background-size: cover;
     overflow: hidden;
     width: 100%;
     height: 200px;
-    opacity: 0.5;
+    opacity: 0.9;
 }
 
 header h1 {
@@ -40,6 +41,16 @@ header h1 {
     margin: 0 auto;
     text-align: center;
 }
+
+section{
+    margin: 20px;
+}
+
+button{
+    margin: 20px;
+}
+
+
 
 nav ul {
     display: grid;
@@ -61,4 +72,36 @@ nav li {
 .Master {
     color: green;
     font-weight: bold;
+}
+
+.allergen {
+    color: #ff5500;
+    font-weight: bold;
+}
+#idname {
+    text-transform: uppercase;
+}
+
+#choose-burger {
+    background-color: black;
+    color: white;
+    
+}
+
+#choose-burger img {
+    width: 220px;
+    height: 300px;
+    
+    
+}
+
+#choose-burger div {
+    padding: 10px;
+    margin: 10px;
+    
+}
+
+button:hover {
+    background-color: red;
+    cursor: pointer;
 }

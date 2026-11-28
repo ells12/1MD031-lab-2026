@@ -1,1 +1,130 @@
-Hello world
+<!DOCTYPE HTML>
+<html lang="en">
+   <head>
+       <title>BurgerOnline</title>
+       <meta charset="utf-8"/>
+       <link rel="stylesheet" href="/css/style.css">
+   </head>
+   <body>
+        <header>
+            <h1>Välkommen till BurgerOnline</h1>
+        </header>
+        
+        <main>
+        <section id="choose-burger">
+            <h2> Välj din burgare</h2>
+            <p> Välj din burgare innan du går vidare </p>
+            
+            <div style="display: inline-block">
+            <h3>Nachoburger</h3>
+            <img src="/img/Burger3.jpg" alt="Nachoburger" title="Nachoburger" style="width: 200px">
+
+            <h4>Innehåller</h4>
+            <ul>
+                <li>Nachos</li>
+                <li>Nöttkött</li>
+                <li>Cheddarsås</li>
+        
+            </ul>
+            <dl>
+            <dt>Allergener</dt>
+                <dd><span class="allergen">Laktos, gluten</span></dd>
+            </dl>
+        </div>
+        <div style="display: inline-block">
+            <h3>Onionburger</h3>
+            <img src="/img/Burger2.jpg" alt="Onionburger" title="Onionburger">
+
+            <h4>Innehåller</h4>
+            <ul>
+                <li>Nötkött</li>
+                <li>Lök</li>
+                <li>Sås</li>
+            </ul>
+            <dl>
+            <dt>Allergener</dt>
+                <dd><span class="allergen">Ägg</span></dd>
+            </dl>
+
+        </div>
+        <div style="display: inline-block">
+            <h3>Salladburger</h3>
+            <img src="/img/burgare1.jpg" alt="Salladburger" title="Salladburger">
+
+            <h4>Innehåller</h4>
+            <ul>
+                <li>Bröd</li>
+                <li>Sallad</li>
+                <li>Sås</li>
+            </ul>
+            <dl>
+            <dt>Allergener</dt>
+                <dd><span class="allergen">Gurka</span></dd>
+            </dl>
+
+        </div>
+      </section>
+        
+
+
+
+        <section id="customerinfo">
+            <h2> Kunduppgifter</h2>
+            <p> Fyll i dina uppgifter nedan </p>
+                <form>
+
+            <p>
+                <label for="fullname">Namn</label><br>
+                <input type="text" id="fullname" name="fn" required="required" placeholder="För- och efternamn">
+            </p>
+            <p>
+                <label for="email">E-post</label><br>
+                <input type="email" id="email" name="em" required="required" placeholder="E-postadress">
+            </p>
+            <p>
+                <label for="street">Gata</label><br>
+                <input type="text" id="street" name="street" required="required" placeholder="Gatuadress">
+            </p>
+            <p>
+                <label for="house">Nummer</label><br>
+                <input type="number" id="house" name="house" required="required" placeholder="Husnummer">
+            </p>
+
+        </form>
+        <form>
+        <p>Kön</p>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Kvinna</label><br>
+
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Man</label><br>
+
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Annat</label><br>
+
+            <input type="radio" id="random" name="gender" value="random" checked>
+            <label for="random">Vill ej ange</label>
+        </form>
+
+        <p>
+            <label for="Betalmetod">Betalmetod</label><br>
+            <select id="Betalmetod" name="Betalmetod">
+                <option>Banköverföring</option>
+                <option>Kreditkort</option>
+                <option>Kontant</option>
+                <option selected="selected">Check</option>
+            </select>
+        </p>
+
+        </section> 
+        
+        <button type="submit">
+            <img src="/img/cart.png" alt="Shopping Cart" title="Shopping Cart" style="width: 20px">
+            Beställ nu! </button>
+            
+        </main>
+        <footer>
+            <p>&copy; BurgerOnline. All rights reserved.</p>
+        </footer>
+   </body>
+</html>
