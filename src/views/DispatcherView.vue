@@ -2,7 +2,11 @@
     <div id="orders">
       <div id="orderList">
         <div v-for="(order, key) in orders" v-bind:key="'order'+key">
-          #{{ key }}: {{ order.orderItems.join(", ") }}
+          #{{ key }}: <span v-for="(amount, burger) in order.orderItems" v-bind:key="burger">
+            {{ burger }}: {{ amount }}
+          </span>
+          <br>
+          {{ order.customer.name }}, {{ order.customer.email }}, {{ order.customer.gender }}, {{ order.customer.payment }}
         </div>
         <button v-on:click="clearQueue">Clear Queue</button>
       </div>
@@ -12,6 +16,9 @@
           </div>
       </div>
     </div>
+
+
+    
   </template>
   <script>
   import io from 'socket.io-client'

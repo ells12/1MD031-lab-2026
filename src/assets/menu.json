@@ -1,0 +1,24 @@
+[
+    {
+        "name": "the Crunch one",
+        "kCal": 750,
+        "lactose": true,
+        "gluten": true,
+        "img": "/img/Burger3.jpg"
+    },
+
+    {
+        "name": "the Platt one",
+        "kCal": 650,
+        "lactose": false,
+        "gluten": true,
+        "img": "/img/Burger2.jpg"
+    },
+    {
+        "name": "the Sallad one",
+        "kCal": 550,
+        "lactose": false, 
+        "gluten": true,
+        "img": "/img/burgare1.jpg"
+    }
+]
