@@ -274,7 +274,7 @@ button {
 }
 
 button:hover {
-    background-color: ffd24d;
+    background-color: #ffd24d;
     cursor: pointer;
 }
 
